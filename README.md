@@ -73,6 +73,11 @@ Only public repositories are mapped.
 [interplanetaryfilesystem repository map](https://github.com/cryptoAGI/interplanetaryfilesystem): all 77 public repositories of [github.com/interplanetaryfilesystem](https://github.com/interplanetaryfilesystem)
 ```
 
+## License
+
+[BANKON](LICENSE): this map is [MIT](LICENSE.MIT). The BANKON name and marks are reserved. The mapped
+repositories are not covered; each keeps its own licence.
+
 ---
 
 [github.com/interplanetaryfilesystem](https://github.com/interplanetaryfilesystem) · [Explanation](EXPLANATION.md) · [Repository map](REPOMAP.md) · [repomapper](https://github.com/cryptoAGI/repomapper) · [bankonme map](https://github.com/cryptoAGI/bankonme)
